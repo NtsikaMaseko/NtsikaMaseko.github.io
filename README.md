@@ -1,13 +1,29 @@
-# Portfolio — version 1.0
+# Portfolio — version 1.1
 
-## Preview
-Extract the ZIP and double-click index.html. No server or subscription is required.
-
-## Publish
-Review all text first. On GitHub, open the repository Code tab, choose Add file > Upload files, and drag the extracted files (not the enclosing folder or ZIP). Commit to main. Pages is already configured to use main / root.
+## Preview and publish
+Extract the ZIP; double-click index.html. Review before publishing. In GitHub Code > Add file > Upload files, upload the contents (not ZIP or containing folder) and commit to main. Existing files with the same names are replaced. Keep the previous ZIP as backup. No paid services required.
 
 ## Edit
-Open content.js in GitHub, click the pencil, edit text between quotation marks, and commit. Keep punctuation and field names intact. Changes propagate to all pages. For apostrophes in single-quoted strings use a curly apostrophe or escape with a backslash. Keep a backup. To add a project, copy an existing project object, give it a unique id, and duplicate a project HTML file with the same id in the filename and body data-page attribute. Update its title.
+Open content.js in GitHub, click the pencil, edit the text inside quotes, and commit. Preserve commas and field names. Use curly apostrophes or escape straight apostrophes with a backslash. Preview locally first if possible. All pages share this content file. No visual CMS is installed.
 
-## Before public sharing
-Verify qualifications, dates, honours wording, and permission to share project details. Add your preferred public contact details to content.js. Do not upload confidential files. The site is a static JavaScript template, not a visual CMS. No external libraries or paid services. The font uses Inter if installed, otherwise Arial/Helvetica.
+## Images and documents
+Upload public-approved assets into images/ or documents/ in the repository (drag a folder containing files, or create a folder using a new file path). Use relative paths and exact case. Example optional project property:
+
+    cover: {src: 'images/cei.jpg', alt: 'Greenhouse at CEI', caption: 'Greenhouse at CEI'},
+
+For each case-study section, optional properties:
+
+    images: [{src: 'images/diagram.png', alt: 'Describe diagram', caption: 'Figure 1'}],
+    documents: [{label: 'Read report (PDF)', href: 'documents/report.pdf'}],
+
+For an experience/education/recognition entry, optional property:
+
+    logo: 'images/logo.svg',
+
+Only use images and logos you have permission to publish. Portrait is optional in content.js. No images or documents are bundled yet.
+
+## New projects
+Copy an existing project object in content.js, choose a unique id (e.g. project-three), and adjust title, category, date, summary and sections. New projects automatically use project.html?id=project-three. No new HTML page required. Existing CEI and football URLs stay unchanged.
+
+## Before sharing with employers
+Verify qualifications, dates, academic recognition, project permissions and public contact details. Never upload confidential material. The font is Inter if installed, otherwise Arial/Helvetica. Website is static JavaScript, not a visual CMS.
