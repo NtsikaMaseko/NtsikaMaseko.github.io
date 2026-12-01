@@ -157,28 +157,28 @@ window.PORTFOLIO = {
   ],
   "focus": [
     {
-      "title": "Strategy & Development",
-      "detail": "Identifying opportunities for improvement and establishing short- and long-term strategic direction."
+      "title": "Strategy and Development",
+      "detail": "Identifying opportunities for improvement, examining existing approaches and developing strategies that address immediate challenges while considering long-term organisational objectives."
     },
     {
-      "title": "Research & Analysis",
-      "detail": "Examining information, trends and existing practices to support informed decision-making."
+      "title": "Research and Analysis",
+      "detail": "Examining information, market trends, audience behaviour and existing practices to establish a deeper understanding of a problem. Using research to challenge assumptions, inform decisions and provide a clear foundation for strategic development."
     },
     {
-      "title": "Brand Strategy",
-      "detail": "Exploring how brands are developed, positioned, structured and managed."
+      "title": "Systems Thinking",
+      "detail": "Understanding how different departments, processes and decisions influence one another within an organisation. Recognising the importance of collaboration across disciplines and considering the wider implications of decisions rather than addressing challenges in isolation."
     },
     {
-      "title": "Marketing & Commercial Strategy",
-      "detail": "Understanding markets, audience needs and opportunities for growth and value creation."
+      "title": "Critical Thinking and Problem-Solving",
+      "detail": "Questioning established practices, examining the underlying causes of problems and exploring alternative approaches. Developing solutions that balance unconventional thinking with practicality, effectiveness and feasibility."
     },
     {
-      "title": "Strategic Communication",
-      "detail": "Developing communication approaches that align with organisational objectives and stakeholder needs."
+      "title": "Brand and Communication Strategy",
+      "detail": "Exploring how businesses and institutions establish their identities, position themselves and communicate with their respective audiences. Developing approaches that consider consistency, accessibility, stakeholder needs and broader organisational objectives."
     },
     {
-      "title": "Systems Thinking & Problem-Solving",
-      "detail": "Understanding how different factors interact within a system to address complex challenges."
+      "title": "Marketing and Consumer Behaviour",
+      "detail": "Understanding the relationship between businesses, their markets and the people they serve. Exploring consumer needs, market opportunities and audience behaviour to inform positioning, commercial development and long-term value creation."
     }
   ],
   "leadership": [
