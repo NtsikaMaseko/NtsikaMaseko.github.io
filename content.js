@@ -9,7 +9,7 @@ window.PORTFOLIO = {
   "portrait": null,
   "about": [
     "I am someone who enjoys solving problems, questioning existing approaches and exploring how things can be done differently. I value critical thinking, not simply as a means of challenging ideas, but as a way of understanding why things are the way they are and identifying where there is room for improvement.",
-    "My interests lie primarily in strategy and research, particularly in understanding how businesses and institutions operate, communicate and develop. I naturally approach challenges from a systems-thinking perspective, considering how different factors influence one another rather than viewing problems in isolation.",
+    "My interests lie primarily in strategy and research, particularly in understanding how businesses, companies and organisations operate, communicate and develop. I naturally approach challenges from a systems-thinking perspective, considering how different factors influence one another rather than viewing problems in isolation.",
     "I believe that effective problem-solving requires curiosity, an openness to different perspectives and a willingness to think beyond conventional approaches.",
     "My academic background in Communication Design, having completed my undergraduate and Honours degrees at the University of Johannesburg, has allowed me to explore these interests across visual communication, digital design, communication strategy, branding, marketing and research. Through these experiences, I have developed a broader understanding of the relationship between strategic thinking, decision-making and practical implementation."
   ],
@@ -131,7 +131,7 @@ window.PORTFOLIO = {
           "text": "The proposed South African Premiership framework is a research-led concept, not an implemented league rebrand. Further visual development and testing are planned."
         }
       ],
-      "listingTitle": "Brand Architecture & Strategic Development"
+      "listingTitle": "Research-led Concept — Brand Architecture & Commercial Strategy"
     }
   ],
   "research": {
@@ -139,9 +139,9 @@ window.PORTFOLIO = {
     "summary": "An investigation into visual identity, sponsorship and brand continuity in South African professional football.",
     "status": "Completed 2026",
     "publications": [
-      "Journal manuscripts in preparation"
+      "My Honours dissertation is currently being adapted into journal articles for potential academic publication. This process involves refining the research findings and developing manuscripts for submission to relevant academic journals."
     ],
-    "interests": "Brand architecture, sponsorship, sports marketing, visual communication and organisational strategy."
+    "focus": "Brand equity and continuity · Brand architecture · Sponsorship structures · Sports marketing · Visual communication · Commercial growth · Organisational strategy"
   },
   "contact": {
     "email": "ntsikamaseko2004@gmail.com",
