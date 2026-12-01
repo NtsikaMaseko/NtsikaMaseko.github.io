@@ -27,3 +27,6 @@ Copy an existing project object in content.js, choose a unique id (e.g. project-
 
 ## Before sharing with employers
 Verify qualifications, dates, academic recognition, project permissions and public contact details. Never upload confidential material. The font is Inter if installed, otherwise Arial/Helvetica. Website is static JavaScript, not a visual CMS.
+
+## Version 1.2 revised
+Home, About and Contact content updated; project case study sections and research content retained from v1.1. Edit content.js for routine changes. The phone is in international format; the renderer strips spaces for dialling. To publish, upload content.js, site.js and style.css to the repository root and commit. Review publicly visible personal information first.
