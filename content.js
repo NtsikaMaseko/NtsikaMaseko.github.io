@@ -4,12 +4,12 @@ window.PORTFOLIO = {
   "name": "Ntsika Maseko",
   "location": "Johannesburg, South Africa",
   "headline": "Strategy, research and problem-solving.",
-  "intro": "My interests lie in strategy, research and problem-solving. I enjoy questioning existing approaches, examining challenges from different perspectives and exploring how businesses and institutions can operate, communicate and develop more effectively.",
+  "intro": "My interests lie in strategy, research and problem-solving. I enjoy questioning existing approaches, examining challenges from different perspectives and exploring how businesses, companies and organisations can operate, communicate and develop more effectively.",
   "aboutIntro": "",
   "portrait": null,
   "about": [
     "I am someone who enjoys solving problems, questioning existing approaches and exploring how things can be done differently. My interests lie primarily in strategy and research, particularly in understanding how businesses, companies and organisations operate, communicate and develop. I value critical and unconventional thinking, approaching challenges from a systems-thinking perspective rather than viewing problems in isolation.",
-    "Having completed my undergraduate and Honours degrees in Communication Design at the University of Johannesburg, I have explored these interests across visual communication, digital design, communication strategy, branding, marketing and research."
+    "Having completed my undergraduate and Honours degrees in Communication Design at the University of Johannesburg, with the latter achieved cum laude, I have explored these interests across visual communication, digital design, communication strategy, branding, marketing and research."
   ],
   "approach": [
     "My approach begins with understanding the context of a problem, the people involved, the resources available and the wider implications of a decision.",
@@ -40,7 +40,7 @@ window.PORTFOLIO = {
     {
       "title": "Bachelor of Arts Honours in Communication Design",
       "subtitle": "University of Johannesburg",
-      "date": "Completed 2026"
+      "date": "Completed 2026 · Cum laude"
     },
     {
       "title": "Bachelor of Arts in Communication Design",
@@ -143,7 +143,7 @@ window.PORTFOLIO = {
     "intro": "Open to professional opportunities."
   },
   "homeIntro": [
-    "My interests lie in strategy, research and problem-solving. I enjoy questioning existing approaches, examining challenges from different perspectives and exploring how businesses and institutions can operate, communicate and develop more effectively.",
+    "My interests lie in strategy, research and problem-solving. I enjoy questioning existing approaches, examining challenges from different perspectives and exploring how businesses, companies and organisations can operate, communicate and develop more effectively.",
     "This portfolio brings together my experience, selected projects and academic research, offering insight into how I think, work and approach challenges."
   ],
   "focus": [
