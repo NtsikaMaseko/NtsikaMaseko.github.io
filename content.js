@@ -8,15 +8,12 @@ window.PORTFOLIO = {
   "aboutIntro": "",
   "portrait": null,
   "about": [
-    "I am someone who enjoys solving problems, questioning existing approaches and exploring how things can be done differently. I value critical thinking, not simply as a means of challenging ideas, but as a way of understanding why things are the way they are and identifying where there is room for improvement.",
-    "My interests lie primarily in strategy and research, particularly in understanding how businesses, companies and organisations operate, communicate and develop. I naturally approach challenges from a systems-thinking perspective, considering how different factors influence one another rather than viewing problems in isolation.",
-    "I believe that effective problem-solving requires curiosity, an openness to different perspectives and a willingness to think beyond conventional approaches.",
-    "My academic background in Communication Design, having completed my undergraduate and Honours degrees at the University of Johannesburg, has allowed me to explore these interests across visual communication, digital design, communication strategy, branding, marketing and research. Through these experiences, I have developed a broader understanding of the relationship between strategic thinking, decision-making and practical implementation."
+    "I am someone who enjoys solving problems, questioning existing approaches and exploring how things can be done differently. My interests lie primarily in strategy and research, particularly in understanding how businesses, companies and organisations operate, communicate and develop. I value critical and unconventional thinking, approaching challenges from a systems-thinking perspective rather than viewing problems in isolation.",
+    "Having completed my undergraduate and Honours degrees in Communication Design at the University of Johannesburg, I have explored these interests across visual communication, digital design, communication strategy, branding, marketing and research."
   ],
   "approach": [
-    "I believe that understanding a problem is just as important as developing a solution. Before deciding on a course of action, I consider the context, the people involved, the resources available and the wider implications of a decision.",
-    "Throughout my academic projects, I have often had to assume responsibilities that would ordinarily be shared across different teams in a professional environment. This has given me an appreciation of how research, strategy, marketing, communication and creative execution contribute to a common objective.",
-    "While my primary interest lies in strategic development, I recognise the importance of understanding how ideas can be translated into practice. I value effectiveness, accessibility and feasibility, rather than pursuing aesthetics or innovation for their own sake."
+    "My approach begins with understanding the context of a problem, the people involved, the resources available and the wider implications of a decision.",
+    "Throughout my academic projects, I have often assumed responsibilities that would ordinarily be shared across different professional teams. This has strengthened my understanding of how research, strategy, marketing, communication and creative execution contribute to a common objective. I value effectiveness, accessibility and feasibility rather than pursuing aesthetics or innovation for their own sake."
   ],
   "experience": [
     {
@@ -24,11 +21,9 @@ window.PORTFOLIO = {
       "subtitle": "University of Johannesburg · Strategic Advisory & Implementation",
       "date": "March – November 2026",
       "detail": [
-        "My involvement with the Centre began as an Honours Participatory Project before developing into a strategic advisory role following an invitation from Godfrey Ndamane to continue working with the Centre beyond the academic project.",
-        "Following a period of research into the Centre's existing branding and digital presence, I identified a recurring issue in previous attempts: insufficient alignment with the University's Corporate Identity (CI) and institutional frameworks. These findings informed the branding and digital strategy that I subsequently developed for the Centre.",
-        "My responsibilities included establishing the strategic direction, advising stakeholders on institutional brand requirements, developing communication proposals and contributing to the development of the Centre's website and branded materials.",
-        "A central part of my role involved acting as a liaison between CEI and the University's relevant corporate departments, including UJ Brand and Marketing, FEBE Marketing and the University's web team. This involved aligning stakeholder objectives, communicating institutional requirements and coordinating the review and approval of proposed solutions.",
-        "The experience required me to balance the Centre's objectives with the University's existing policies, structures and brand requirements, while considering costs, approval processes and the practical requirements of implementation."
+        "Initially involved through an Honours Participatory Project, my engagement developed into a strategic advisory role following an invitation from Godfrey Ndamane to continue working with the Centre.",
+        "Research into previous branding and digital initiatives revealed insufficient alignment with the University's Corporate Identity (CI) and institutional frameworks. These findings informed the branding and digital strategy that I developed for CEI.",
+        "My role also involved liaising between CEI, UJ Brand and Marketing, FEBE Marketing and the University's web team, coordinating stakeholder requirements and approval processes. The engagement resulted in the formal approval of the brand lockups and proposed website layouts."
       ]
     },
     {
@@ -36,10 +31,8 @@ window.PORTFOLIO = {
       "subtitle": "Peer Tutor & Mentor",
       "date": "March 2024 – November 2025",
       "detail": [
-        "Having experienced the challenges of transitioning into university during my own first year, I intentionally applied for a tutoring position to help students navigate a similar journey.",
-        "I was appointed as a tutor responsible for five first-year Communication Design modules, working alongside two colleagues in 2024, with an additional colleague joining in 2025. While tutoring formed part of my responsibilities, much of my time was devoted to mentoring. This involved helping students adjust to university life, navigate digital tools and academic systems, and develop a sense of confidence and belonging within the department and the broader university environment.",
-        "My decision to pursue this role was also shaped by my earlier leadership experience at Mondeor High School, where I served as Head Boy in 2022. I viewed leadership not simply as a title, but as a responsibility to understand, support and serve those around me.",
-        "The experience reinforced the importance of empathy, accessibility and understanding people's individual circumstances when addressing challenges."
+        "Having recognised the challenges of transitioning into university during my own first year, I intentionally pursued a tutoring role to support incoming students.",
+        "Alongside tutoring five first-year Communication Design modules, much of my time was devoted to mentoring, helping students navigate academic systems, digital tools and university life while fostering a sense of belonging."
       ]
     }
   ],
@@ -75,10 +68,8 @@ window.PORTFOLIO = {
       "subtitle": "Communication Strategy Team — Work Shadowing",
       "date": "October – November 2025",
       "detail": [
-        "During my time at VML, I shadowed Brand Strategist Payal Maharajh and Lead Strategist Olwethu Bandezi, gaining exposure to the strategic processes of a global marketing and communications agency.",
-        "The experience helped me recognise my problem-solving capabilities and understand the importance of collaboration across departments. Observing how different teams contributed to shared objectives strengthened my appreciation of systems thinking within a professional environment.",
-        "I also gained exposure to executive-level communication through engagements with Chief Operating Officers (COOs) and other senior executives from external organisations. This helped me develop an understanding of how to engage with decision-makers, communicate ideas effectively and present strategic proposals.",
-        "Throughout the programme, I participated in client briefings, contributed to strategic ideation and project planning, and engaged with strategists across different VML offices. I also developed and presented a brand strategy proposal, allowing me to apply my academic knowledge within a professional setting."
+        "Shadowed Brand Strategist Payal Maharajh and Lead Strategist Olwethu Bandezi, gaining exposure to strategic development, cross-departmental collaboration and professional problem-solving.",
+        "The experience involved client briefings, strategic ideation and engagements with Chief Operating Officers (COOs) and other senior executives from external companies. Developing and presenting a brand strategy proposal further strengthened my understanding of systems thinking and how to communicate strategic ideas to decision-makers."
       ]
     },
     {
@@ -158,27 +149,27 @@ window.PORTFOLIO = {
   "focus": [
     {
       "title": "Strategy and Development",
-      "detail": "Identifying opportunities for improvement, examining existing approaches and developing strategies that address immediate challenges while considering long-term organisational objectives."
+      "detail": "Identifying opportunities for improvement and developing strategies that consider both immediate needs and long-term objectives."
     },
     {
       "title": "Research and Analysis",
-      "detail": "Examining information, market trends, audience behaviour and existing practices to establish a deeper understanding of a problem. Using research to challenge assumptions, inform decisions and provide a clear foundation for strategic development."
+      "detail": "Examining information, trends and existing practices to support informed decision-making."
     },
     {
       "title": "Systems Thinking",
-      "detail": "Understanding how different departments, processes and decisions influence one another within an organisation. Recognising the importance of collaboration across disciplines and considering the wider implications of decisions rather than addressing challenges in isolation."
+      "detail": "Understanding how different departments, processes and decisions influence one another within an organisation."
     },
     {
       "title": "Critical Thinking and Problem-Solving",
-      "detail": "Questioning established practices, examining the underlying causes of problems and exploring alternative approaches. Developing solutions that balance unconventional thinking with practicality, effectiveness and feasibility."
+      "detail": "Questioning established practices, identifying underlying problems and exploring practical and unconventional solutions."
     },
     {
       "title": "Brand and Communication Strategy",
-      "detail": "Exploring how businesses and institutions establish their identities, position themselves and communicate with their respective audiences. Developing approaches that consider consistency, accessibility, stakeholder needs and broader organisational objectives."
+      "detail": "Exploring how brands are structured, positioned, managed and communicated to their respective audiences."
     },
     {
       "title": "Marketing and Consumer Behaviour",
-      "detail": "Understanding the relationship between businesses, their markets and the people they serve. Exploring consumer needs, market opportunities and audience behaviour to inform positioning, commercial development and long-term value creation."
+      "detail": "Understanding consumer needs, market opportunities and their relationship with commercial growth."
     }
   ],
   "leadership": [
@@ -187,9 +178,7 @@ window.PORTFOLIO = {
       "subtitle": "Head Boy",
       "date": "2022",
       "detail": [
-        "Serving as Head Boy was an important part of my personal development. I regarded the position as a badge of honour and, more importantly, a responsibility to serve my fellow students, understand their needs and represent their interests.",
-        "The role required me to engage with both students and school leadership, balancing the needs of the student body with the responsibilities and expectations of the school.",
-        "This experience helped shape my understanding of leadership as a form of service rather than merely a position of authority."
+        "Representing the student body and liaising with school leadership shaped my understanding of leadership as a responsibility to serve, rather than merely a position of authority."
       ]
     }
   ]
